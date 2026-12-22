@@ -10,7 +10,7 @@ A collection of challenges focused on database vulnerabilities, misconfiguration
 - [Archetype](./../Boxes/Archetype.md) — SMB anonymous login, privileges misconfiguration, plaintext credentials, reverse shell
 - [Unified](./../Boxes/Unified.md) — CVE-2021-44228, MongoDB misconfiguration, reverse shell  
 #### Easy
-- [[Reactor]] — React2Shell RCE, SQLite database, password cracking, Node.js Inspector, SUID Bash
+- [Reactor](./../Boxes/Reactor.md) — React2Shell RCE, SQLite database, password cracking, Node.js Inspector, SUID Bash
 #### Medium
 
 #### Hard
